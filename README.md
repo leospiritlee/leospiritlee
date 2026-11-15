@@ -1,19 +1,92 @@
-### Hi, I'm Leo 👋
+<div align="center">
 
-这里主要放自己写过的代码 —— 以 Java / Spring 生态为主，外加一点 Python 小工具。
-早期的学习资料已改用 Star 与 List 收藏，仓库列表只保留原创内容。
+# Hi, I'm Leo 👋
 
-**🔧 常用技术栈**
-`Java`  `Spring Boot`  `Spring`  `Maven`  `Python`  `CSS`
+把读过的书，整理成**能查、能读、能下载**的在线笔记。
 
-**📦 重点仓库**
-- **SpringBootDemo** — Spring Boot 项目骨架与练习（含单元测试）
-- **DesignPatterns** — 设计模式示例集：工厂 / 代理 / 装饰器 / 责任链
-- **JavaStudyDemo** — Java 基础、IO 与并发练习记录
-- **java-algorithms** — 数据结构与算法笔记（含自己的修改）
-- **leospiritlee.github.io** — 个人静态站点
+[![书站导航](https://img.shields.io/badge/📚_书站导航-47_个在线站点-0969da?style=for-the-badge)](https://leospiritlee.github.io/books-index/)
+[![个人主页](https://img.shields.io/badge/🏠_个人主页-leospiritlee.github.io-57606a?style=for-the-badge)](https://leospiritlee.github.io/)
+[![GitHub](https://img.shields.io/badge/GitHub-leospiritlee-181717?style=for-the-badge&logo=github)](https://github.com/leospiritlee)
 
-**🌱 最近在整理**
-归档长期停滞的练习仓库，给主力项目补 README 与 topics。
+</div>
 
-<!-- TODO：补上你的当前方向 / 所在地 / 联系方式，删掉这行注释 -->
+---
+
+## 📚 书站导航 · 47 个在线阅读站
+
+每本书都是「**原 PDF + 按章 Markdown + docsify 在线阅读站**」，仓库根目录可直接下载 PDF。
+全部收拢在一个支持搜索、按分类筛选的导航页里：
+
+<div align="center">
+
+### 👉 [打开书站导航](https://leospiritlee.github.io/books-index/)
+
+</div>
+
+<table>
+<tr>
+<td align="center"><b>分类</b></td>
+<td align="center"><b>站点数</b></td>
+<td align="left"><b>代表书目</b></td>
+</tr>
+<tr><td>计算机基础</td><td align="center">13</td><td>CSAPP、算法数据结构、Git 原理、Go / Python 内核、浏览器内核</td></tr>
+<tr><td>Java 生态</td><td align="center">9</td><td>JVM 原理、Java 并发、Spring 源码 / Boot / Cloud、Dubbo3</td></tr>
+<tr><td>数据与中间件</td><td align="center">7</td><td>MySQL、Redis、消息队列、Elasticsearch、存储系统</td></tr>
+<tr><td>课程速学笔记</td><td align="center">6</td><td>计算机网络、操作系统、计算机组成原理（哈工大）、CS 速成课</td></tr>
+<tr><td>架构与工程</td><td align="center">5</td><td>凤凰架构、支付系统设计、领域驱动设计、工程实践</td></tr>
+<tr><td>AI / Agent</td><td align="center">4</td><td>主流 AI 技术、AI Agent 开发、机器学习系统、AI 音视频实现</td></tr>
+<tr><td>入门手册</td><td align="center">3</td><td>数学入门、英语入门、英语语法</td></tr>
+</table>
+
+<details>
+<summary>📖 <b>展开看 7 个分类的统计口径</b></summary>
+<br>
+
+统计来自本地 `build_index.py` 生成的索引，共 47 个站点、7 个分类。
+导航页每次新增书后由 `sync_nav.py` 一键重新生成并同步，分类数会自动更新。
+
+</details>
+
+---
+
+## 📌 置顶仓库
+
+| 仓库 | 说明 |
+|:---|:---|
+| [**books-index**](https://github.com/leospiritlee/books-index) | 47 个书站的统一导航（可搜索 / 按分类筛选） |
+| [**ai-llm-internals-notes**](https://github.com/leospiritlee/ai-llm-internals-notes) | 12 章按「一条 token 的旅程」组织：Transformer、预训练、RLHF、推理与 RAG |
+| [**csapp-notes**](https://github.com/leospiritlee/csapp-notes) | CS:APP 26 讲速学笔记：位运算、汇编、存储器层次、链接、虚拟内存 |
+| [**java-concurrency-notes**](https://github.com/leospiritlee/java-concurrency-notes) | 12 章讲「怎么把并发写对」：三要素、JUC、线程池与并发设计模式 |
+| [**leospiritlee**](https://github.com/leospiritlee/leospiritlee) | 本页的配置文件 |
+
+---
+
+## 🔧 技术栈
+
+<div align="center">
+
+`Java` · `Spring Boot` · `Spring` · `Maven` · `Python` · `CSS` · `Markdown` · `docsify`
+
+</div>
+
+## 🧰 早期练习仓库
+
+<details>
+<summary>展开查看（Java / Spring 方向，已归档整理）</summary>
+<br>
+
+| 仓库 | 内容 |
+|:---|:---|
+| [SpringBootDemo](https://github.com/leospiritlee/SpringBootDemo) | Spring Boot 项目骨架与练习（含单元测试） |
+| [DesignPatterns](https://github.com/leospiritlee/DesignPatterns) | 设计模式示例集：工厂 / 代理 / 装饰器 / 责任链 |
+| [JavaStudyDemo](https://github.com/leospiritlee/JavaStudyDemo) | Java 基础、IO 与并发练习记录 |
+
+</details>
+
+---
+
+<div align="center">
+
+<sub>账号以原创技术笔记为主 · 早期学习资料已改用 Star 与 List 收藏 · 仓库列表只保留原创内容</sub>
+
+</div>
