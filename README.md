@@ -4,7 +4,7 @@
 
 把读过的书，整理成**能查、能读、能下载**的在线笔记。
 
-[![书站导航](https://img.shields.io/badge/📚_书站导航-62_个在线站点-0969da?style=for-the-badge)](https://leospiritlee.github.io/books-index/)
+[![书站导航](https://img.shields.io/badge/📚_书站导航-63_个在线站点-0969da?style=for-the-badge)](https://leospiritlee.github.io/books-index/)
 [![个人主页](https://img.shields.io/badge/🏠_个人主页-leospiritlee.github.io-57606a?style=for-the-badge)](https://leospiritlee.github.io/)
 [![GitHub](https://img.shields.io/badge/GitHub-leospiritlee-181717?style=for-the-badge&logo=github)](https://github.com/leospiritlee)
 
@@ -12,7 +12,7 @@
 
 ---
 
-## 📚 书站导航 · 62 个在线阅读站
+## 📚 书站导航 · 63 个在线阅读站
 
 每本书都是「**原 PDF + 按章 Markdown + docsify 在线阅读站**」，仓库根目录可直接下载 PDF。
 全部收拢在一个支持搜索、按分类筛选的导航页里：
@@ -34,7 +34,7 @@
 <tr><td>数据与中间件</td><td align="center">7</td><td>MySQL、Redis、消息队列、Elasticsearch、存储系统</td></tr>
 <tr><td>课程速学笔记</td><td align="center">6</td><td>计算机网络、操作系统、计算机组成原理（哈工大）、CS 速成课</td></tr>
 <tr><td>架构与工程</td><td align="center">8</td><td>凤凰架构、支付系统设计、领域驱动设计、分布式系统理论、隐私计算</td></tr>
-<tr><td>AI / Agent</td><td align="center">14</td><td>主流 AI、AI Agent、机器学习系统、AI 图像/音视频生成、多模态、可解释性、模型编辑</td></tr>
+<tr><td>AI / Agent</td><td align="center">15</td><td>主流 AI、AI Agent、机器学习系统、AI 图像/音视频/文档解析、多模态、可解释性、模型编辑</td></tr>
 <tr><td>入门手册</td><td align="center">3</td><td>数学入门、英语入门、英语语法</td></tr>
 </table>
 
@@ -42,7 +42,7 @@
 <summary>📖 <b>展开看 7 个分类的统计口径</b></summary>
 <br>
 
-统计来自本地 `build_index.py` 生成的索引，共 62 个站点、7 个分类。
+统计来自本地 `build_index.py` 生成的索引，共 63 个站点、7 个分类。
 导航页每次新增书后由 `sync_nav.py` 一键重新生成并同步，分类数会自动更新。
 
 </details>
@@ -53,7 +53,7 @@
 
 | 仓库 | 说明 |
 |:---|:---|
-| [**books-index**](https://github.com/leospiritlee/books-index) | 62 个书站的统一导航（可搜索 / 按分类筛选） |
+| [**books-index**](https://github.com/leospiritlee/books-index) | 63 个书站的统一导航（可搜索 / 按分类筛选） |
 | [**ai-llm-internals-notes**](https://github.com/leospiritlee/ai-llm-internals-notes) | 12 章按「一条 token 的旅程」组织：Transformer、预训练、RLHF、推理与 RAG |
 | [**csapp-notes**](https://github.com/leospiritlee/csapp-notes) | CS:APP 26 讲速学笔记：位运算、汇编、存储器层次、链接、虚拟内存 |
 | [**java-concurrency-notes**](https://github.com/leospiritlee/java-concurrency-notes) | 12 章讲「怎么把并发写对」：三要素、JUC、线程池与并发设计模式 |
